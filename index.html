@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bay — car maintenance</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%23f0a202'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Arial Narrow,sans-serif' font-size='42' font-weight='700' fill='%231a1203'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="side">
+      <div class="brand">
+        <div class="mark" aria-hidden="true">B</div>
+        <div>
+          <h1>BAY</h1>
+          <p>Garage log</p>
+        </div>
+      </div>
+      <nav class="nav" id="nav" aria-label="Sections"></nav>
+      <p class="side-note">Mileage, service dates, and a plain-language second opinion. Your log stays in this browser.</p>
+    </aside>
+    <main class="main">
+      <header class="topbar" id="topbar"></header>
+      <div id="view"></div>
+    </main>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast" class="toast" role="status"></div>
+  <noscript><p style="padding:24px">Bay needs JavaScript. Your log is stored in this browser.</p></noscript>
+  <script src="js/store.js"></script>
+  <script src="js/intervals.js"></script>
+  <script src="js/diagnostics.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
